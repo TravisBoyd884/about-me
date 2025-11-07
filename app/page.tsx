@@ -183,12 +183,9 @@ export default function Home() {
         <h1 className="text-9xl pt-20 ">Thanks!</h1>
         <div className="flex gap-20">
           <video
-            src="/idk.mov"
+            src="/firework.mov"
             controls
-            autoPlay
-            loop
-            muted
-            className="w-80 h-auto rounded-lg"
+            className="w-200 h-auto rounded-lg"
           />
         </div>
       </div>
