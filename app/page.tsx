@@ -2,64 +2,196 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
+    <>
+      <div className="relative h-screen w-screen">
         <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
+          className="relative h-screen w-screen"
+          src="/id-bg.webp"
+          alt="Background"
+          width={1372}
+          height={840}
           priority
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+      </div>
+      <div className="flex flex-col items-center bg-[var(--color-poop)] h-screen w-screen gap-20">
+        <h1 className="text-9xl pt-20 ">I'm an RA at OakView</h1>
+        <Image
+          className="w-100 rounded-2xl"
+          src="/ra.jpg"
+          alt="Background"
+          width={2476}
+          height={3024}
+          priority
+        />
+        <a
+          href="https://gx.games/games/7q3sr0/oak-view-hall/tracks/cce087cb-3329-4ebb-9b35-bd7590e5b121/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="rounded-lg px-4 py-2 border hover:bg-amber-300"
+        >
+          Play Oak View Hall
+        </a>
+      </div>
+      <div className="flex flex-col items-center bg-black h-screen w-screen gap-20">
+        <h1 className="text-9xl pt-20 ">I &lt;3 Costco</h1>
+        <div className="flex gap-20">
+          <Image
+            className="w-100 rounded-2xl"
+            src="/costco.jpg"
+            alt="Background"
+            width={2476}
+            height={3024}
+            priority
+          />
+          <Image
+            className="w-100 rounded-2xl"
+            src="/costco2.jpg"
+            alt="Background"
+            width={2476}
+            height={3024}
+            priority
+          />
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </div>
+      <div className="flex flex-col items-center bg-[var(--color-poop)] h-screen w-screen gap-20">
+        <h1 className="text-9xl pt-20 ">I &lt;3 Microcenter</h1>
+        <div className="flex gap-20">
+          <Image
+            className="w-120 rounded-2xl"
+            src="/Shaq.jpg"
+            alt="Background"
+            width={2476}
+            height={3024}
+            priority
+          />
+          <Image
+            className="w-200 rounded-2xl"
+            src="/microcenter.jpg"
+            alt="Background"
+            width={2476}
+            height={3024}
+            priority
+          />
         </div>
-      </main>
-    </div>
+      </div>
+      <div className="flex flex-col items-center bg-black h-screen w-screen gap-20">
+        <h1 className="text-9xl pt-20 ">I &lt;3 Counter Strike</h1>
+        <div className="flex gap-20">
+          <Image
+            className="w-200 h-100 rounded-2xl"
+            src="/cshours.png"
+            alt="Background"
+            width={2476}
+            height={3024}
+            priority
+          />
+          <Image
+            className="w-200 rounded-2xl"
+            src="/csmarket.png"
+            alt="Background"
+            width={2476}
+            height={3024}
+            priority
+          />
+        </div>
+      </div>
+      <div className="flex flex-col items-center bg-[var(--color-poop)] h-screen w-screen gap-20">
+        <h1 className="text-9xl pt-20 ">I &lt;3 Bananas</h1>
+        <div className="flex gap-20">
+          <Image
+            className="w-60 h-100 rounded-2xl"
+            src="/Banana.webp"
+            alt="Background"
+            width={2476}
+            height={3024}
+            priority
+          />
+          <Image
+            className="w-100 h-100 rounded-2xl"
+            src="/IMG_6545.png"
+            alt="Background"
+            width={2476}
+            height={3024}
+            priority
+          />
+        </div>
+      </div>
+      <div className="flex flex-col items-center bg-black h-screen w-screen gap-20">
+        <h1 className="text-9xl pt-20 ">I &lt;3 Family</h1>
+        <div className="flex gap-20">
+          <Image
+            className="w-100 h-100 rounded-2xl"
+            src="/fam1.jpg"
+            alt="Background"
+            width={2476}
+            height={3024}
+            priority
+          />
+          <Image
+            className="w-200 h-100 rounded-2xl"
+            src="/fam2.jpg"
+            alt="Background"
+            width={2476}
+            height={3024}
+            priority
+          />
+        </div>
+      </div>
+      <div className="flex flex-col items-center bg-[var(--color-poop)] h-screen w-screen gap-20">
+        <h1 className="text-9xl pt-20 ">I Don't Like Marine Corps</h1>
+        <div className="flex gap-20">
+          <Image
+            className="w-100 h-100 rounded-2xl"
+            src="/marine1.jpg"
+            alt="Background"
+            width={2476}
+            height={3024}
+            priority
+          />
+          <Image
+            className="w-60 h-100 rounded-2xl"
+            src="/marine2.png"
+            alt="Background"
+            width={2476}
+            height={3024}
+            priority
+          />
+        </div>
+      </div>
+      <div className="flex flex-col items-center bg-black h-screen w-screen gap-20">
+        <h1 className="text-9xl pt-20 ">I &lt;3 Gym</h1>
+        <div className="flex gap-20">
+          <Image
+            className="w-100 h-150 rounded-2xl"
+            src="/gym1.jpg"
+            alt="Background"
+            width={2476}
+            height={3024}
+            priority
+          />
+          <Image
+            className="w-100 h-150 rounded-4xl"
+            src="/gym2.png"
+            alt="Background"
+            width={2476}
+            height={3024}
+            priority
+          />
+        </div>
+      </div>
+      <div className="flex flex-col items-center bg-[var(--color-poop)] h-screen w-screen gap-20">
+        <h1 className="text-9xl pt-20 ">Thanks!</h1>
+        <div className="flex gap-20">
+          <video
+            src="/idk.mov"
+            controls
+            autoPlay
+            loop
+            muted
+            className="w-80 h-auto rounded-lg"
+          />
+        </div>
+      </div>
+    </>
   );
 }
